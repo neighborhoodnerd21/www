@@ -79,7 +79,16 @@ h1 {
   font-optical-sizing: auto;
   font-weight: 800;
   font-style: normal;
-  font-size: 2.5rem;
+  font-size: 2rem;
+  color: aliceblue;
+}
+
+.subheading-text {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem;
   color: aliceblue;
 }
 
@@ -88,7 +97,7 @@ h2 {
   font-optical-sizing: auto;
   font-weight: 800;
   font-style: normal;
-  font-size: 2rem;
+  font-size: 1.5rem;
   color: aliceblue;
 }
 
@@ -97,7 +106,7 @@ h2 {
 }
 
 #banner {
-  background-image: url("./public/images/banner-sm.webp");
+  background-image: url("./public/images/main-banner.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -272,6 +281,24 @@ h2 {
     font-size: 3rem;
   }
 
+  .subheading-text {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    color: aliceblue;
+  }
+
+  h2 {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 2.5rem;
+    color: aliceblue;
+  }
+
   .ang {
     color: #0dcaf0;
   }
@@ -317,6 +344,24 @@ h2 {
 @media screen and (min-width: 1200px) {
   h1 {
     font-size: 5rem;
+  }
+
+  .subheading-text {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    color: aliceblue;
+  }
+
+  h2 {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 3rem;
+    color: aliceblue;
   }
 
   #hero img {
