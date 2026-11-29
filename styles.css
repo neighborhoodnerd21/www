@@ -83,6 +83,15 @@ h1 {
   color: aliceblue;
 }
 
+h2 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 2rem;
+  color: aliceblue;
+}
+
 .text-cobalt {
   color: var(--cobalt);
 }
@@ -95,15 +104,15 @@ h1 {
 }
 
 #hero {
-    background:
-      repeating-linear-gradient(
-        135deg,
-        transparent,
-        transparent 18px,
-        rgba(46, 55, 254, 0.15) 19px,
-        rgba(46, 55, 254, 0.15) 20px
-      ),
-      linear-gradient(135deg, #000814 0%, #001d3d 100%);
+  background:
+    repeating-linear-gradient(
+      135deg,
+      transparent,
+      transparent 18px,
+      rgba(46, 55, 254, 0.15) 19px,
+      rgba(46, 55, 254, 0.15) 20px
+    ),
+    linear-gradient(135deg, #000814 0%, #001d3d 100%);
 }
 
 #hero img {
@@ -116,15 +125,15 @@ h1 {
 }
 
 #profile {
-    background:
-      repeating-linear-gradient(
-        135deg,
-        transparent,
-        transparent 18px,
-        rgba(46, 55, 254, 0.15) 19px,
-        rgba(46, 55, 254, 0.15) 20px
-      ),
-      linear-gradient(135deg, #000814 0%, #001d3d 100%);
+  background:
+    repeating-linear-gradient(
+      135deg,
+      transparent,
+      transparent 18px,
+      rgba(46, 55, 254, 0.15) 19px,
+      rgba(46, 55, 254, 0.15) 20px
+    ),
+    linear-gradient(135deg, #000814 0%, #001d3d 100%);
 }
 
 .profile-img {
@@ -132,16 +141,23 @@ h1 {
   height: auto;
 }
 
+#foss-banner {
+  background-image: url("./public/images/foss-banner.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 #foss-hero {
-    background:
-      repeating-linear-gradient(
-        135deg,
-        transparent,
-        transparent 18px,
-        rgba(46, 55, 254, 0.15) 19px,
-        rgba(46, 55, 254, 0.15) 20px
-      ),
-      linear-gradient(135deg, #000814 0%, #001d3d 100%);
+  background:
+    repeating-linear-gradient(
+      135deg,
+      transparent,
+      transparent 18px,
+      rgba(46, 55, 254, 0.15) 19px,
+      rgba(46, 55, 254, 0.15) 20px
+    ),
+    linear-gradient(135deg, #000814 0%, #001d3d 100%);
 }
 
 .card-text-box {
@@ -261,7 +277,15 @@ h1 {
   }
 
   #banner {
-    background-image: url("./public/images/banner.webp");
+    background-image: url("./public/images/main-banner.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  #foss-banner {
+    background-image: url("./public/images/foss-banner.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
