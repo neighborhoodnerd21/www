@@ -79,7 +79,7 @@ h1 {
   font-optical-sizing: auto;
   font-weight: 800;
   font-style: normal;
-  font-size: 2rem;
+  font-size: 1.5rem;
   color: aliceblue;
 }
 
@@ -97,7 +97,7 @@ h2 {
   font-optical-sizing: auto;
   font-weight: 800;
   font-style: normal;
-  font-size: 1.5rem;
+  font-size: 1rem;
   color: aliceblue;
 }
 
@@ -343,7 +343,7 @@ h2 {
 
 @media screen and (min-width: 1200px) {
   h1 {
-    font-size: 5rem;
+    font-size: 4rem;
   }
 
   .subheading-text {
