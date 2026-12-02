@@ -45,10 +45,6 @@
   font-style: normal;
 }
 
-.hide-sm {
-  display: none;
-}
-
 html {
   margin: 0;
   padding: 0;
@@ -60,7 +56,7 @@ body {
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  background-color: #003566;
+  background-color: #001d3d;
   color: aliceblue;
 }
 
@@ -79,7 +75,7 @@ h1 {
   font-optical-sizing: auto;
   font-weight: 800;
   font-style: normal;
-  font-size: 1.5rem;
+  font-size: 1.75rem;
   color: aliceblue;
 }
 
@@ -175,7 +171,7 @@ h2 {
 }
 
 .card {
-  background-color: #000;
+  background-color: #000814;
   color: aliceblue;
 }
 
@@ -262,14 +258,7 @@ h2 {
 
 @media screen and (min-width: 768px) {
   body {
-    background: linear-gradient(
-      135deg,
-      #000814 0%,
-      #001d3d 25%,
-      #003566 50%,
-      #001d3d 75%,
-      #000814 100%
-    );
+    background: linear-gradient(135deg, #000814 0%, #001d3d 50%, #000814 100%);
     background-attachment: fixed;
   }
 
