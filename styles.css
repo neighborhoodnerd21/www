@@ -206,6 +206,25 @@ h2 {
     linear-gradient(135deg, #000814 0%, #001d3d 100%);
 }
 
+#openit-banner {
+  background-image: url("./public/images/foss-banner.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#openit-hero {
+  background:
+    repeating-linear-gradient(
+      135deg,
+      transparent,
+      transparent 18px,
+      rgba(46, 55, 254, 0.15) 19px,
+      rgba(46, 55, 254, 0.15) 20px
+    ),
+    linear-gradient(135deg, #000814 0%, #001d3d 100%);
+}
+
 .card-text-box {
   background-color: rgba(0, 0, 0, 0.9);
   color: aliceblue;
