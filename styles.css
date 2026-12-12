@@ -100,11 +100,16 @@ body::before {
 
 .navbar .nav-link {
   color: #0041c2;
+  font-size: 75%;
 }
 
 .navbar .nav-link:hover,
 .navbar .nav-link.active {
   color: #001d3d;
+}
+
+.navbar .nav-link svg {
+  fill: currentColor;
 }
 
 footer {
