@@ -100,7 +100,6 @@ body::before {
 
 .navbar .nav-link {
   color: #0041c2;
-  font-size: 75%;
 }
 
 .navbar .nav-link:hover,
@@ -319,6 +318,10 @@ h2 {
 /* text gradient end */
 
 @media screen and (min-width: 768px) {
+  .navbar .nav-link {
+    font-size: 75%;
+  }
+
   h1 {
     font-size: 3rem;
   }
