@@ -10,6 +10,6 @@ This project is licensed under the GNU General Public License v3.0 - see the
 
 ### Third-Party Software
 
-This project dynamically links to [Bootstrap](https://getbootstrap.com/) via a
-public CDN. Bootstrap is an external framework developed by its respective
-authors and is subject to the terms of the [MIT License](https://github.com).
+This project contains Bootstrap v5.3.9, an external framework developed by its
+respective authors and is subject to the terms of the
+[MIT License](https://github.com).
