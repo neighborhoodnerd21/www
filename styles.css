@@ -4,6 +4,12 @@
   --cobalt-trans-80: rgba(46, 55, 254, 0.8);
 }
 
+/*
+* {
+  outline: 1px solid red !important;
+}
+*/
+
 .vt323-regular {
   font-family: "VT323", monospace;
   font-weight: 400;
@@ -147,7 +153,6 @@ h2 {
 }
 
 .feature-icon-small {
-  margin-right: 10px;
   width: 3.5rem;
   height: 3.5rem;
 }
