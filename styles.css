@@ -164,28 +164,151 @@ h2 {
   background-repeat: no-repeat;
 }
 
-#hero {
-  background:
-    repeating-linear-gradient(
-      135deg,
-      transparent,
-      transparent 18px,
-      rgba(46, 55, 254, 0.15) 19px,
-      rgba(46, 55, 254, 0.15) 20px
-    ),
-    linear-gradient(135deg, #000814 0%, #001d3d 100%);
+.particles {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 240px;
+  background-color: #000814;
+  overflow: hidden;
 }
 
-#profile {
-  background:
-    repeating-linear-gradient(
-      135deg,
-      transparent,
-      transparent 18px,
-      rgba(46, 55, 254, 0.15) 19px,
-      rgba(46, 55, 254, 0.15) 20px
-    ),
-    linear-gradient(135deg, #000814 0%, #001d3d 100%);
+.particles-text {
+  position: relative;
+  z-index: 2;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.orb-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.orb {
+  position: absolute;
+  bottom: -20px;
+  width: var(--size, 8px);
+  height: var(--size, 8px);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    #7dd3fc 0%,
+    #3b82f6 60%,
+    transparent 100%
+  );
+  box-shadow: 0 0 12px 2px rgba(56, 189, 248, 0.6);
+  filter: blur(1px);
+  opacity: 0;
+  animation: floatParticle var(--duration, 8s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.orb:nth-child(1) {
+  left: 8%;
+  --size: 6px;
+  --duration: 7s;
+  --delay: 0s;
+  --drift: 25px;
+}
+.orb:nth-child(2) {
+  left: 18%;
+  --size: 10px;
+  --duration: 10s;
+  --delay: 1.5s;
+  --drift: -30px;
+}
+.orb:nth-child(3) {
+  left: 28%;
+  --size: 5px;
+  --duration: 6s;
+  --delay: 3s;
+  --drift: 15px;
+}
+.orb:nth-child(4) {
+  left: 39%;
+  --size: 12px;
+  --duration: 11s;
+  --delay: 0.5s;
+  --drift: -20px;
+}
+.orb:nth-child(5) {
+  left: 50%;
+  --size: 7px;
+  --duration: 8s;
+  --delay: 2.2s;
+  --drift: 35px;
+}
+.orb:nth-child(6) {
+  left: 61%;
+  --size: 9px;
+  --duration: 9s;
+  --delay: 4s;
+  --drift: -25px;
+}
+.orb:nth-child(7) {
+  left: 72%;
+  --size: 6px;
+  --duration: 7.5s;
+  --delay: 1s;
+  --drift: 20px;
+}
+.orb:nth-child(8) {
+  left: 81%;
+  --size: 11px;
+  --duration: 12s;
+  --delay: 2.8s;
+  --drift: -35px;
+}
+.orb:nth-child(9) {
+  left: 90%;
+  --size: 5px;
+  --duration: 6.5s;
+  --delay: 0.8s;
+  --drift: 18px;
+}
+.orb:nth-child(10) {
+  left: 45%;
+  --size: 8px;
+  --duration: 9.5s;
+  --delay: 3.5s;
+  --drift: -15px;
+}
+
+#profile-banner {
+  background-image: url("./public/images/profile-banner.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.profile-container {
+  position: relative;
+  background: linear-gradient(135deg, #000814 0%, #001d3d 100%);
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.profile-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(to right, rgba(0, 29, 61, 0.3) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 29, 61, 0.3) 1px, transparent 1px);
+
+  background-size: 58px 58px;
+
+  pointer-events: none;
+  z-index: 1;
+}
+
+.profile-container > * {
+  position: relative;
+  z-index: 2;
 }
 
 .profile-img {
@@ -239,6 +362,8 @@ h2 {
 .card {
   background-color: #000814;
   color: aliceblue;
+  height: 100%;
+  width: 100%;
 }
 
 .card h3 {
@@ -261,9 +386,6 @@ h2 {
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
-/* text gradient start */
-
-/* Safe Fallback: Readable default color */
 .gradient-text {
   color: #1e90ff;
 }
@@ -272,7 +394,6 @@ h2 {
   color: #1e90ff;
 }
 
-/* Enhancements for modern browsers */
 @supports (background-clip: text) or (-webkit-background-clip: text) {
   .gradient-text {
     background-image: linear-gradient(90deg, #0041c2, #1e90ff);
@@ -311,6 +432,23 @@ h2 {
   }
 }
 
+@keyframes floatParticle {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate3d(var(--drift, 20px), -280px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
 @keyframes textShimmer {
   0% {
     background-position: 0% center;
@@ -320,7 +458,13 @@ h2 {
   }
 }
 
-/* text gradient end */
+@media (prefers-reduced-motion: reduce) {
+  .orb {
+    animation: none;
+    opacity: 0.4;
+    bottom: 50%;
+  }
+}
 
 @media screen and (min-width: 768px) {
   .navbar .nav-link {
