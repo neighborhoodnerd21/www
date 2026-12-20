@@ -2,6 +2,13 @@
   --cobalt: rgb(46, 55, 254);
   --cobalt-trans: rgba(46, 55, 254, 0.3);
   --cobalt-trans-80: rgba(46, 55, 254, 0.8);
+  --cyberpunk-dark: rgba(0, 6, 14, 1);
+  --cyberpunk-lime: rgba(154, 159, 23, 1);
+  --cyberpunk-sky: rgba(84, 193, 230, 1);
+  --cyberpunk-red: rgba(197, 0, 60, 1);
+  --cyberpunk-darkred: rgba(136, 4, 37, 1);
+  --cyberpunk-yellow: rgba(243, 230, 0, 1);
+  --cyberpunk-foam: rgba(85, 234, 212, 1);
 }
 
 /*
@@ -9,47 +16,6 @@
   outline: 1px solid red !important;
 }
 */
-
-.vt323-regular {
-  font-family: "VT323", monospace;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.source-code-pro-light {
-  font-family: "Source Code Pro", monospace;
-  font-optical-sizing: auto;
-  font-weight: 300;
-  font-style: normal;
-}
-
-.source-code-pro-normal {
-  font-family: "Source Code Pro", monospace;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.source-code-pro-bold {
-  font-family: "Source Code Pro", monospace;
-  font-optical-sizing: auto;
-  font-weight: 800;
-  font-style: normal;
-}
-
-.inter-normal {
-  font-family: "Inter", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.inter-bold {
-  font-family: "Inter", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 800;
-  font-style: normal;
-}
 
 html {
   margin: 0;
