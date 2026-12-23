@@ -84,16 +84,14 @@ p {
   background-color: #000000;
 }
 
-.nav-link {
+.navbar .nav-link,
+.navbar .nav-link:visited {
   color: var(--cyberpunk-yellow);
 }
 
-.nav-link.active,
-.nav-link.active:hover {
-  color: var(--cyberpunk-lime);
-}
-
-.nav-link:hover {
+.navbar .nav-link:hover,
+.navbar .nav-link.active,
+.navbar .nav-link.active:hover {
   color: var(--cyberpunk-lime);
 }
 
