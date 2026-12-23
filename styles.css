@@ -117,6 +117,10 @@ footer {
   min-height: 10dvh;
 }
 
+footer svg {
+  fill: currentColor;
+}
+
 #banner {
   background-image: url("./public/images/banner-2.webp");
   background-size: cover;
@@ -245,7 +249,7 @@ footer {
   max-width: 1000px;
   height: 400px;
   margin: 2rem auto;
-  background-color: var(--cyberpunk-dark);
+  background-color: black;
   border-radius: 10px;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
   overflow: hidden;
@@ -315,10 +319,9 @@ footer {
 }
 */
 
-.typewriter {
+.type-welcome {
   overflow: hidden;
   font-family: monospace;
-  font-style: bold;
   color: var(--cyberpunk-lime);
   border-right: 0.15em solid cyan;
   white-space: nowrap;
@@ -329,7 +332,95 @@ footer {
     blink-caret 0.75s step-end infinite;
   animation:
     typing 3.5s steps(40, end),
-    blink-caret 0.75s step-end infinite;
+    blink-cyan-caret 0.75s step-end 5 forwards;
+}
+
+.type-cycle {
+  display: inline-block;
+  overflow: hidden;
+  font-family: monospace;
+  white-space: nowrap;
+  color: var(--cyberpunk-blue);
+  border-right: 0.1em solid cyan;
+  width: 0;
+  vertical-align: top;
+  animation:
+    cycle-type 9s infinite,
+    blink-yellow-caret 0.75s step-end infinite;
+}
+
+.type-cycle::before {
+  content: "OPEN SUPPORT";
+  animation: change-word 9s infinite;
+}
+
+.word-container {
+  display: inline-block;
+  height: 1.2em;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.word-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-animation: cycleWords 9s infinite ease-in-out;
+  animation: cycleWords 9s infinite ease-in-out;
+}
+
+.fade-in-one {
+  opacity: 0;
+  -webkit-transform: translateY(20px);
+  -ms-transform: translateY(20px);
+  transform: translateY(20px);
+  -webkit-animation: fadeInUp 0.8s ease-out forwards;
+  animation: fadeInUp 0.8s ease-out forwards;
+  -webkit-animation-delay: 3.5s;
+  animation-delay: 3.5s;
+}
+
+.fade-in-two {
+  opacity: 0;
+  -webkit-transform: translateY(20px);
+  -ms-transform: translateY(20px);
+  transform: translateY(20px);
+  -webkit-animation: fadeInUp 0.8s ease-out forwards;
+  animation: fadeInUp 0.8s ease-out forwards;
+  -webkit-animation-delay: 4s;
+  animation-delay: 6s;
+}
+
+.fade-in-three {
+  opacity: 0;
+  -webkit-transform: translateY(20px);
+  -ms-transform: translateY(20px);
+  transform: translateY(20px);
+  -webkit-animation: fadeInUp 0.8s ease-out forwards;
+  animation: fadeInUp 0.8s ease-out forwards;
+  -webkit-animation-delay: 4s;
+  animation-delay: 8s;
+}
+
+@keyframes floatParticle {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate3d(var(--drift, 20px), -280px, 0) scale(1.1);
+    opacity: 0;
+  }
 }
 
 @-webkit-keyframes typing {
@@ -350,7 +441,7 @@ footer {
   }
 }
 
-@-webkit-keyframes blink-caret {
+@-webkit-keyframes blink-cyan-caret {
   from,
   to {
     border-color: transparent;
@@ -360,7 +451,7 @@ footer {
   }
 }
 
-@keyframes blink-caret {
+@keyframes blink-cyan-caret {
   from,
   to {
     border-color: transparent;
@@ -370,20 +461,134 @@ footer {
   }
 }
 
-@keyframes floatParticle {
-  0% {
-    transform: translate3d(0, 0, 0) scale(0.6);
-    opacity: 0;
+@-webkit-keyframes blink-yellow-caret {
+  from,
+  to {
+    border-color: transparent;
   }
-  20% {
-    opacity: 0.85;
+  50% {
+    border-color: red;
   }
-  80% {
-    opacity: 0.7;
+}
+
+@keyframes blink-yellow-caret {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: red;
+  }
+}
+
+@keyframes cycle-type {
+  /* Word 3: "FUTURE" */
+  0%,
+  3% {
+    width: 0;
+  }
+  12%,
+  22% {
+    width: 12ch;
+  }
+  30%,
+  33.33% {
+    width: 0;
+  }
+
+  /* Word 1: "SUPPORT" */
+  33.34%,
+  36% {
+    width: 0;
+  }
+  45%,
+  55% {
+    width: 13ch;
+  }
+  63%,
+  66.66% {
+    width: 0;
+  }
+
+  /* Word 2: "MINDS" */
+  66.67%,
+  70% {
+    width: 0;
+  }
+  79%,
+  89% {
+    width: 11ch;
+  }
+  97%,
+  100% {
+    width: 0;
+  }
+}
+
+/* 2. Swap text precisely when width hits 0 */
+@keyframes change-word {
+  0%,
+  33.33% {
+    content: "OPEN FUTURE";
+  }
+  33.34%,
+  66.66% {
+    content: "OPEN SUPPORT";
+  }
+  66.67%,
+  100% {
+    content: "OPEN MINDS";
+  }
+}
+
+@-webkit-keyframes cycleWords {
+  0%,
+  25% {
+    -webkit-transform: translateY(0%);
+    transform: translateY(0%);
+  }
+  33%,
+  58% {
+    -webkit-transform: translateY(-25%);
+    transform: translateY(-25%);
+  }
+  66%,
+  91% {
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
   }
   100% {
-    transform: translate3d(var(--drift, 20px), -280px, 0) scale(1.1);
-    opacity: 0;
+    -webkit-transform: translateY(-75%);
+    transform: translateY(-75%);
+  }
+}
+
+@keyframes cycleWords {
+  0%,
+  25% {
+    -webkit-transform: translateY(0%);
+    transform: translateY(0%);
+  }
+  33%,
+  58% {
+    -webkit-transform: translateY(-25%);
+    transform: translateY(-25%);
+  }
+  66%,
+  91% {
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+  }
+  100% {
+    -webkit-transform: translateY(-75%);
+    transform: translateY(-75%);
+  }
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
@@ -393,14 +598,6 @@ footer {
   }
   100% {
     background-position: 200% center;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .orb {
-    animation: none;
-    opacity: 0.4;
-    bottom: 50%;
   }
 }
 
@@ -429,3 +626,11 @@ footer {
 @media screen and (min-width: 1200px) {
 }
 */
+
+@media (prefers-reduced-motion: reduce) {
+  .orb {
+    animation: none;
+    opacity: 0.4;
+    bottom: 50%;
+  }
+}
