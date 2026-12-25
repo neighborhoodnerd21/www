@@ -23,7 +23,7 @@ h3 {
 }
 
 .action-call {
-  min-width: 230px;
+  min-width: 210px;
 }
 
 .card {
@@ -43,42 +43,15 @@ h3 {
   fill: #ffd500;
 }
 
-.feature-icon-small {
-  width: 1.2rem;
-  height: 1.2rem;
-  fill: #ffd500;
-  margin: 5px;
-}
-
-footer {
-  min-height: 10dvh;
-}
-
-footer svg {
-  fill: currentColor;
-}
-
 @media (prefers-reduced-motion: reduce) {
 }
 
 @media screen and (min-width: 768px) {
-  h1 {
-    font-size: 3.3rem;
-  }
-
-  h2 {
-    font-size: 2.3rem;
-  }
-
   .hero h2 {
     font-size: 4rem;
     padding: 20px;
     margin: 0;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-  }
-
-  .ang {
-    color: #0dcaf0;
   }
 
   #openit-hero {
@@ -88,18 +61,6 @@ footer svg {
   .card-bounce:hover {
     transform: translateY(-5px);
     border: 1px solid var(--cobalt-trans-80);
-  }
-
-  .pinstripe-gradient {
-    background:
-      repeating-linear-gradient(
-        90deg,
-        transparent,
-        transparent 18px,
-        rgba(46, 55, 254, 0.3) 18px,
-        rgba(46, 55, 254, 0.3) 20px
-      ),
-      linear-gradient(135deg, #000000 0%, #001338 100%);
   }
 }
 

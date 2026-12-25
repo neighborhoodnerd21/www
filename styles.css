@@ -117,20 +117,23 @@ p {
   fill: currentColor;
 }
 
+.icon-sm {
+  width: 2rem;
+  height: 2rem;
+  fill: #ffd500;
+  margin: 3px;
+}
+
 footer {
   margin: 1.5rem;
-  min-height: 30px;
+  min-height: 10dvh;
   font-size: 0.7rem;
   color: var(--cyberpunk-sky-30);
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
-
-footer svg {
-  fill: currentColor;
-}
 /* <--- end ---> */
 
-/* SEMI-GLOBAL */
+/* SEMI GLOBAL */
 .particles {
   position: relative;
   display: grid;
@@ -244,7 +247,7 @@ footer svg {
 /* --- end --- */
 
 /* --- LOCAL --- */
-#main-banner {
+#nn21-hero {
   background-image: url("./public/img/banner-1.webp");
   background-size: cover;
   background-position: center;
@@ -328,7 +331,7 @@ footer svg {
     font-size: 1.5rem;
   }
 
-  #banner {
+  #nn21-hero {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -406,22 +409,6 @@ footer svg {
   }
 
   .type-cycle::before {
-    animation: none;
-  }
-
-  .fade-in-one {
-    -webkit-animation: none;
-    animation: none;
-  }
-
-  .fade-in-two {
-    -webkit-animation: none;
-    animation: none;
-  }
-
-  .fade-in-three {
-    opacity: 0;
-    -webkit-animation: none;
     animation: none;
   }
 }
