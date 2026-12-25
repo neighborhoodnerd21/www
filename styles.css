@@ -110,7 +110,7 @@ p {
 }
 
 footer {
-  min-height: 10dvh;
+  min-height: 30px;
 }
 
 footer svg {
