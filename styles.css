@@ -29,7 +29,8 @@
   --cyberpunk-dark: rgba(0, 6, 14, 1);
   --cyberpunk-lime: rgba(154, 159, 23, 1);
   --cyberpunk-sky: rgba(84, 193, 230, 1);
-  --cyberpunk-sky-muted: rgba(84, 193, 230, 0.3);
+  --cyberpunk-sky-30: rgba(84, 193, 230, 0.3);
+  --cyberpunk-sky-80: rgba(84, 193, 230, 0.8);
   --cyberpunk-red: rgba(197, 0, 60, 1);
   --cyberpunk-darkred: rgba(136, 4, 37, 1);
   --cyberpunk-yellow: rgba(243, 230, 0, 1);
@@ -56,6 +57,7 @@ body {
   background-attachment: fixed;
 }
 
+/* ---[] TEXT FORMATTING START []--- */
 h1 {
   font-family: "Google Sans", sans-serif;
   font-optical-sizing: auto;
@@ -80,19 +82,25 @@ p {
   font-size: 85%;
 }
 
+.drop-shadow-text {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+/* ---[end] */
+
+/* ---[] MAIN NAV []--- */
 .navbar {
   background-color: #000000;
 }
 
 .navbar .nav-link,
 .navbar .nav-link:visited {
-  color: var(--cyberpunk-yellow);
+  color: var(--cyberpunk-sky);
 }
 
 .navbar .nav-link:hover,
 .navbar .nav-link.active,
 .navbar .nav-link.active:hover {
-  color: var(--cyberpunk-lime);
+  color: var(--cyberpunk-sky-80);
 }
 
 .nav-link svg {
@@ -100,32 +108,26 @@ p {
 }
 
 .navbar-brand {
-  color: var(--cyberpunk-yellow);
+  color: var(--cyberpunk-sky);
 }
 
 .navbar-brand:hover {
-  color: var(--cyberpunk-lime);
+  color: var(--cyberpunk-sky-80);
 }
 
 .navbar-brand svg {
   fill: currentColor;
 }
-
-footer {
-  min-height: 10dvh;
-}
-
-footer svg {
-  fill: currentColor;
-}
+/* ---[end] */
 
 #banner {
-  background-image: url("./public/images/banner-2.webp");
+  background-image: url("./public/img/banner-1.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
+/* ---[] PARTICLES []--- */
 .particles {
   position: relative;
   display: grid;
@@ -236,12 +238,9 @@ footer svg {
   --delay: 3.5s;
   --drift: -15px;
 }
+/* ---[end] */
 
-.drop-shadow-text {
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-}
-
-/* Window Container */
+/* ---[] TERMINAL WINDOW START []--- */
 .terminal-window {
   width: 100%;
   max-width: 1000px;
@@ -256,9 +255,8 @@ footer svg {
   font-family: "Fira Code", "Courier New", Courier, monospace;
 }
 
-/* Top Toolbar */
 .terminal-header {
-  background-color: var(--cyberpunk-sky-muted);
+  background-color: var(--cyberpunk-sky-30);
   height: 34px;
   padding: 0 14px;
   display: flex;
@@ -297,7 +295,6 @@ footer svg {
   font-size: 13px;
 }
 
-/* Terminal Body */
 .terminal-body {
   padding: 16px;
   color: #cdd6f4;
@@ -311,97 +308,141 @@ footer svg {
   white-space: pre-wrap;
   word-break: break-word;
 }
+/* ---[end] */
+
+footer {
+  min-height: 10dvh;
+}
+
+footer svg {
+  fill: currentColor;
+}
+
+@media screen and (min-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  #banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  .type-welcome {
+    overflow: hidden;
+    font-family: monospace;
+    color: var(--cyberpunk-yellow);
+    border-right: 0.15em solid cyan;
+    white-space: nowrap;
+    margin: 0 auto;
+    letter-spacing: 0.1em;
+    -webkit-animation:
+      typing 3.5s steps(40, end),
+      blink-caret 0.75s step-end infinite;
+    animation:
+      typing 3.5s steps(40, end),
+      blink-cyan-caret 0.75s step-end 5 forwards;
+  }
+
+  .type-cycle {
+    display: inline-block;
+    overflow: hidden;
+    font-family: monospace;
+    white-space: nowrap;
+    color: var(--cyberpunk-blue);
+    border-right: 0.7em solid cyan;
+    width: 0;
+    vertical-align: top;
+    animation:
+      cycle-type 9s infinite,
+      blink-yellow-caret 0.75s step-end infinite;
+  }
+
+  .type-cycle::before {
+    content: "OPEN SUPPORT";
+    animation: change-word 9s infinite;
+  }
+
+  .fade-in-one {
+    opacity: 0;
+    -webkit-transform: translateY(20px);
+    -ms-transform: translateY(20px);
+    transform: translateY(20px);
+    -webkit-animation: fadeInUp 0.8s ease-out forwards;
+    animation: fadeInUp 0.8s ease-out forwards;
+    -webkit-animation-delay: 3.5s;
+    animation-delay: 3.5s;
+  }
+
+  .fade-in-two {
+    opacity: 0;
+    -webkit-transform: translateY(20px);
+    -ms-transform: translateY(20px);
+    transform: translateY(20px);
+    -webkit-animation: fadeInUp 0.8s ease-out forwards;
+    animation: fadeInUp 0.8s ease-out forwards;
+    -webkit-animation-delay: 4s;
+    animation-delay: 6s;
+  }
+
+  .fade-in-three {
+    opacity: 0;
+    -webkit-transform: translateY(20px);
+    -ms-transform: translateY(20px);
+    transform: translateY(20px);
+    -webkit-animation: fadeInUp 0.8s ease-out forwards;
+    animation: fadeInUp 0.8s ease-out forwards;
+    -webkit-animation-delay: 4s;
+    animation-delay: 8s;
+  }
+}
 
 /*
-@supports (background-clip: text) or (-webkit-background-clip: text) {
+@media screen and (min-width: 1200px) {
 }
 */
 
-.type-welcome {
-  overflow: hidden;
-  font-family: monospace;
-  color: var(--cyberpunk-lime);
-  border-right: 0.15em solid cyan;
-  white-space: nowrap;
-  margin: 0 auto;
-  letter-spacing: 0.1em;
-  -webkit-animation:
-    typing 3.5s steps(40, end),
-    blink-caret 0.75s step-end infinite;
-  animation:
-    typing 3.5s steps(40, end),
-    blink-cyan-caret 0.75s step-end 5 forwards;
-}
+@media (prefers-reduced-motion: reduce) {
+  .orb {
+    animation: none;
+    opacity: 0.4;
+    bottom: 50%;
+  }
 
-.type-cycle {
-  display: inline-block;
-  overflow: hidden;
-  font-family: monospace;
-  white-space: nowrap;
-  color: var(--cyberpunk-blue);
-  border-right: 0.1em solid cyan;
-  width: 0;
-  vertical-align: top;
-  animation:
-    cycle-type 9s infinite,
-    blink-yellow-caret 0.75s step-end infinite;
-}
+  .type-welcome {
+    -webkit-animation: none;
+    animation: none;
+  }
 
-.type-cycle::before {
-  content: "OPEN SUPPORT";
-  animation: change-word 9s infinite;
-}
+  .type-cycle {
+    animation: none;
+  }
 
-.word-container {
-  display: inline-block;
-  height: 1.2em;
-  overflow: hidden;
-  vertical-align: top;
-}
+  .type-cycle::before {
+    animation: none;
+  }
 
-.word-list {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-  -ms-flex-direction: column;
-  flex-direction: column;
-  -webkit-animation: cycleWords 9s infinite ease-in-out;
-  animation: cycleWords 9s infinite ease-in-out;
-}
+  .fade-in-one {
+    -webkit-animation: none;
+    animation: none;
+  }
 
-.fade-in-one {
-  opacity: 0;
-  -webkit-transform: translateY(20px);
-  -ms-transform: translateY(20px);
-  transform: translateY(20px);
-  -webkit-animation: fadeInUp 0.8s ease-out forwards;
-  animation: fadeInUp 0.8s ease-out forwards;
-  -webkit-animation-delay: 3.5s;
-  animation-delay: 3.5s;
-}
+  .fade-in-two {
+    -webkit-animation: none;
+    animation: none;
+  }
 
-.fade-in-two {
-  opacity: 0;
-  -webkit-transform: translateY(20px);
-  -ms-transform: translateY(20px);
-  transform: translateY(20px);
-  -webkit-animation: fadeInUp 0.8s ease-out forwards;
-  animation: fadeInUp 0.8s ease-out forwards;
-  -webkit-animation-delay: 4s;
-  animation-delay: 6s;
-}
-
-.fade-in-three {
-  opacity: 0;
-  -webkit-transform: translateY(20px);
-  -ms-transform: translateY(20px);
-  transform: translateY(20px);
-  -webkit-animation: fadeInUp 0.8s ease-out forwards;
-  animation: fadeInUp 0.8s ease-out forwards;
-  -webkit-animation-delay: 4s;
-  animation-delay: 8s;
+  .fade-in-three {
+    opacity: 0;
+    -webkit-animation: none;
+    animation: none;
+  }
 }
 
 @keyframes floatParticle {
@@ -487,7 +528,7 @@ footer svg {
   }
   12%,
   22% {
-    width: 12ch;
+    width: 14ch;
   }
   30%,
   33.33% {
@@ -501,7 +542,7 @@ footer svg {
   }
   45%,
   55% {
-    width: 13ch;
+    width: 15ch;
   }
   63%,
   66.66% {
@@ -515,7 +556,7 @@ footer svg {
   }
   79%,
   89% {
-    width: 11ch;
+    width: 13ch;
   }
   97%,
   100% {
@@ -596,39 +637,5 @@ footer svg {
   }
   100% {
     background-position: 200% center;
-  }
-}
-
-@media screen and (min-width: 768px) {
-  h1 {
-    font-size: 2rem;
-  }
-
-  h2 {
-    font-size: 1.5rem;
-  }
-
-  .ang {
-    color: #0dcaf0;
-  }
-
-  #banner {
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-  }
-}
-
-/*
-@media screen and (min-width: 1200px) {
-}
-*/
-
-@media (prefers-reduced-motion: reduce) {
-  .orb {
-    animation: none;
-    opacity: 0.4;
-    bottom: 50%;
   }
 }

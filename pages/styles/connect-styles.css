@@ -1,0 +1,195 @@
+@font-face {
+  font-family: "Google Sans";
+  src: url("./public/fonts/google-sans/googlesans-regular.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Google Sans";
+  src: url("./public/fonts/google-sans/googlesans-bold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: bold;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Google Sans";
+  src: url("./public/fonts/google-sans/googlesans-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --cobalt-trans: rgba(46, 55, 254, 0.1);
+  --cobalt-trans-80: rgba(46, 55, 254, 0.8);
+  --cyberpunk-dark: rgba(0, 6, 14, 1);
+  --cyberpunk-lime: rgba(154, 159, 23, 1);
+  --cyberpunk-sky: rgba(84, 193, 230, 1);
+  --cyberpunk-sky-muted: rgba(84, 193, 230, 0.3);
+  --cyberpunk-red: rgba(197, 0, 60, 1);
+  --cyberpunk-darkred: rgba(136, 4, 37, 1);
+  --cyberpunk-yellow: rgba(243, 230, 0, 1);
+  --cyberpunk-foam: rgba(85, 234, 212, 1);
+  --cyberpunk-blue: rgba(0, 30, 255, 1);
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  background-color: #000814;
+}
+
+h1 {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: bold;
+  font-size: 1.5rem;
+}
+
+h2 {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 1rem;
+}
+
+body {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  color: var(--cyberpunk-sky);
+  margin: 0;
+  min-height: 100vh;
+  background-color: #001d3d;
+  background-attachment: fixed;
+}
+
+/* ---[begin] */
+/* ---[] MAIN NAV []--- */
+.navbar {
+  background-color: #000000;
+}
+
+.navbar .nav-link,
+.navbar .nav-link:visited {
+  color: var(--cyberpunk-sky);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active,
+.navbar .nav-link.active:hover {
+  color: var(--cyberpunk-sky-80);
+}
+
+.nav-link svg {
+  fill: currentColor;
+}
+
+.navbar-brand {
+  color: var(--cyberpunk-sky);
+}
+
+.navbar-brand:hover {
+  color: var(--cyberpunk-sky-80);
+}
+
+.navbar-brand svg {
+  fill: currentColor;
+}
+
+footer {
+  min-height: 10dvh;
+}
+
+.feature-icon-small {
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+.banner {
+  background-image: url("../../public/img/banner-1.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.profile-container {
+  position: relative;
+  background: linear-gradient(135deg, #03045e 0%, #00b4d8 100%);
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.profile-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(to right, rgba(0, 29, 61, 0.3) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 29, 61, 0.3) 1px, transparent 1px);
+
+  background-size: 58px 58px;
+
+  pointer-events: none;
+  z-index: 1;
+}
+
+.profile-container > * {
+  position: relative;
+  z-index: 2;
+}
+
+.profile-img {
+  max-width: 100%;
+  height: auto;
+}
+
+.text-bg-black {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.drop-shadow-text {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/*
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+}
+*/
+
+@media screen and (min-width: 768px) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+  }
+
+  .banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  .profile-img {
+    max-width: 80%;
+    height: auto;
+  }
+}
+
+/*
+@media screen and (min-width: 1200px) {
+}
+*/
