@@ -1,9 +1,9 @@
 h2,
 h3 {
-  color: var(--cyberpunk-yellow);
+  color: var(--cyberpunk-sky);
 }
 
-#openit-banner {
+#openit-hero {
   background-image: url("../../public/img/banner-1.webp");
   background-size: cover;
   background-position: center;
@@ -13,19 +13,17 @@ h3 {
   align-content: center;
 }
 
-.hero {
-  margin-top: 25px;
-  margin-bottom: 25px;
+.openit-hero-banner {
   background: var(--cyberpunk-dark);
+  min-height: 35vh;
 }
 
-.hero h2 {
-  font-size: 2rem;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+.openit-hero-banner h2 {
+  font-size: 4rem;
 }
 
 .action-call {
-  min-width: 250px;
+  min-width: 230px;
 }
 
 .card {
@@ -83,7 +81,7 @@ footer svg {
     color: #0dcaf0;
   }
 
-  #openit-banner {
+  #openit-hero {
     background-attachment: fixed;
   }
 

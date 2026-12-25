@@ -71,14 +71,14 @@ p {
 }
 
 .spacer {
-  height: 12vh;
-}
-
-.spacer-2 {
   height: 8vh;
 }
 
-.text-small {
+.spacer-sm {
+  height: 4vh;
+}
+
+.text-sm {
   font-size: 80%;
 }
 
@@ -118,8 +118,11 @@ p {
 }
 
 footer {
+  margin: 1.5rem;
   min-height: 30px;
-  font-size: 0.8rem;
+  font-size: 0.7rem;
+  color: var(--cyberpunk-sky-30);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 footer svg {
