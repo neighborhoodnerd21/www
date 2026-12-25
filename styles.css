@@ -70,6 +70,14 @@ p {
   font-size: 0.8rem;
 }
 
+.spacer {
+  height: 12vh;
+}
+
+.spacer-2 {
+  height: 8vh;
+}
+
 .text-small {
   font-size: 80%;
 }
@@ -111,6 +119,7 @@ p {
 
 footer {
   min-height: 30px;
+  font-size: 0.8rem;
 }
 
 footer svg {

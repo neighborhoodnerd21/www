@@ -1,3 +1,8 @@
+h2,
+h3 {
+  color: var(--cyberpunk-yellow);
+}
+
 #openit-banner {
   background-image: url("../../public/img/banner-1.webp");
   background-size: cover;
