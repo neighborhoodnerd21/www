@@ -24,14 +24,6 @@
   font-display: swap;
 }
 
-@font-face {
-  font-family: "BungeeInline Regular";
-  src: url("./public/fonts/bungeeinline-regular.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
   --cobalt-trans: rgba(46, 55, 254, 0.1);
   --cobalt-trans-80: rgba(46, 55, 254, 0.8);
@@ -60,7 +52,8 @@ body {
   background-color: #001d3d;
   color: var(--cyberpunk-sky);
   margin: 0;
-  min-height: 100vh;
+  height: 100vh;
+  height: 100dvh;
   background-attachment: fixed;
 }
 
@@ -135,7 +128,8 @@ p {
 
 footer {
   margin: 1.5rem;
-  min-height: 10dvh;
+  height: 20vh;
+  height: 20dvh;
   font-size: 0.9rem;
   color: var(--cyberpunk-sky-30);
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
@@ -266,6 +260,8 @@ footer .row {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  min-height: 80vh;
+  min-height: 80dvh;
 }
 
 .terminal-window {
