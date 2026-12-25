@@ -1,0 +1,136 @@
+#openit-banner {
+  background-image: url("../../public/img/banner-1.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 15px;
+  min-height: 60vh;
+  align-content: center;
+}
+
+.hero {
+  margin-top: 25px;
+  margin-bottom: 25px;
+  background: var(--cyberpunk-dark);
+}
+
+.hero h2 {
+  font-size: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.card-text-box {
+  background-color: rgba(0, 0, 0, 0.9);
+  color: aliceblue;
+}
+
+.card {
+  background-color: #000814;
+  color: aliceblue;
+  height: 100%;
+  width: 100%;
+}
+
+.card h3 {
+  margin-bottom: 1rem;
+}
+
+.card-link {
+  align-self: end;
+}
+
+.card-text svg {
+  width: 3.5rem;
+  height: 3.5rem;
+  fill: #ffd500;
+}
+
+.feature-icon-small {
+  width: 1rem;
+  height: 1rem;
+  fill: #ffd500;
+  margin: 7px;
+}
+
+footer {
+  min-height: 10dvh;
+}
+
+footer svg {
+  fill: currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+}
+
+@media screen and (min-width: 768px) {
+  h1 {
+    font-size: 3.3rem;
+  }
+
+  h2 {
+    font-size: 2.3rem;
+  }
+
+  .hero h2 {
+    font-size: 4rem;
+    padding: 20px;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+
+  .ang {
+    color: #0dcaf0;
+  }
+
+  #openit-banner {
+    background-attachment: fixed;
+  }
+
+  .card-bounce:hover {
+    transform: translateY(-5px);
+    border: 1px solid var(--cobalt-trans-80);
+  }
+
+  .pinstripe-gradient {
+    background:
+      repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 18px,
+        rgba(46, 55, 254, 0.3) 18px,
+        rgba(46, 55, 254, 0.3) 20px
+      ),
+      linear-gradient(135deg, #000000 0%, #001338 100%);
+  }
+}
+
+/*
+@media screen and (min-width: 1200px) {
+}
+*/
+
+@keyframes floatParticle {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate3d(var(--drift, 20px), -280px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orb {
+    animation: none;
+    opacity: 0.4;
+    bottom: 50%;
+  }
+}

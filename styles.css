@@ -1,3 +1,4 @@
+/* --- GLOBALS --- */
 @font-face {
   font-family: "Google Sans";
   src: url("./public/fonts/google-sans/googlesans-regular.woff2")
@@ -41,37 +42,28 @@
 html {
   margin: 0;
   padding: 0;
-  background-color: #000814;
+  font-family: "Google Sans", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 18px;
 }
 
 body {
-  font-family: "Google Sans", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-  font-size: 14px;
+  background-color: #001d3d;
   color: var(--cyberpunk-sky);
   margin: 0;
   min-height: 100vh;
-  background-color: #001d3d;
   background-attachment: fixed;
 }
 
-/* ---[] TEXT FORMATTING START []--- */
 h1 {
-  font-family: "Google Sans", sans-serif;
-  font-optical-sizing: auto;
   font-weight: 700;
-  font-style: normal;
-  font-size: 1.2rem;
+  font-size: 2rem;
 }
 
 h2 {
-  font-family: "Google Sans", sans-serif;
-  font-optical-sizing: auto;
   font-weight: 700;
-  font-style: normal;
-  font-size: 1rem;
+  font-size: 1.5rem;
 }
 
 p {
@@ -79,15 +71,13 @@ p {
 }
 
 .text-small {
-  font-size: 85%;
+  font-size: 80%;
 }
 
 .drop-shadow-text {
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
-/* ---[end] */
 
-/* ---[] MAIN NAV []--- */
 .navbar {
   background-color: #000000;
 }
@@ -118,16 +108,17 @@ p {
 .navbar-brand svg {
   fill: currentColor;
 }
-/* ---[end] */
 
-#banner {
-  background-image: url("./public/img/banner-1.webp");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+footer {
+  min-height: 10dvh;
 }
 
-/* ---[] PARTICLES []--- */
+footer svg {
+  fill: currentColor;
+}
+/* <--- end ---> */
+
+/* SEMI-GLOBAL */
 .particles {
   position: relative;
   display: grid;
@@ -238,9 +229,16 @@ p {
   --delay: 3.5s;
   --drift: -15px;
 }
-/* ---[end] */
+/* --- end --- */
 
-/* ---[] TERMINAL WINDOW START []--- */
+/* --- LOCAL --- */
+#main-banner {
+  background-image: url("./public/img/banner-1.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 .terminal-window {
   width: 100%;
   max-width: 1000px;
@@ -308,15 +306,6 @@ p {
   white-space: pre-wrap;
   word-break: break-word;
 }
-/* ---[end] */
-
-footer {
-  min-height: 10dvh;
-}
-
-footer svg {
-  fill: currentColor;
-}
 
 @media screen and (min-width: 768px) {
   h1 {
@@ -344,7 +333,7 @@ footer svg {
     letter-spacing: 0.1em;
     -webkit-animation:
       typing 3.5s steps(40, end),
-      blink-caret 0.75s step-end infinite;
+      blink-cyan-caret 0.75s step-end infinite;
     animation:
       typing 3.5s steps(40, end),
       blink-cyan-caret 0.75s step-end 5 forwards;
@@ -354,14 +343,17 @@ footer svg {
     display: inline-block;
     overflow: hidden;
     font-family: monospace;
-    white-space: nowrap;
     color: var(--cyberpunk-blue);
     border-right: 0.7em solid cyan;
+    white-space: nowrap;
     width: 0;
     vertical-align: top;
+    -webkit-animation:
+      cycle-type 9s infinite,
+      blink-red-caret 0.75s step-end infinite;
     animation:
       cycle-type 9s infinite,
-      blink-yellow-caret 0.75s step-end infinite;
+      blink-red-caret 0.75s step-end infinite;
   }
 
   .type-cycle::before {
@@ -369,7 +361,7 @@ footer svg {
     animation: change-word 9s infinite;
   }
 
-  .fade-in-one {
+  .fade-in {
     opacity: 0;
     -webkit-transform: translateY(20px);
     -ms-transform: translateY(20px);
@@ -378,28 +370,6 @@ footer svg {
     animation: fadeInUp 0.8s ease-out forwards;
     -webkit-animation-delay: 3.5s;
     animation-delay: 3.5s;
-  }
-
-  .fade-in-two {
-    opacity: 0;
-    -webkit-transform: translateY(20px);
-    -ms-transform: translateY(20px);
-    transform: translateY(20px);
-    -webkit-animation: fadeInUp 0.8s ease-out forwards;
-    animation: fadeInUp 0.8s ease-out forwards;
-    -webkit-animation-delay: 4s;
-    animation-delay: 6s;
-  }
-
-  .fade-in-three {
-    opacity: 0;
-    -webkit-transform: translateY(20px);
-    -ms-transform: translateY(20px);
-    transform: translateY(20px);
-    -webkit-animation: fadeInUp 0.8s ease-out forwards;
-    animation: fadeInUp 0.8s ease-out forwards;
-    -webkit-animation-delay: 4s;
-    animation-delay: 8s;
   }
 }
 
@@ -416,7 +386,6 @@ footer svg {
   }
 
   .type-welcome {
-    -webkit-animation: none;
     animation: none;
   }
 
@@ -500,7 +469,7 @@ footer svg {
   }
 }
 
-@-webkit-keyframes blink-yellow-caret {
+@-webkit-keyframes blink-red-caret {
   from,
   to {
     border-color: transparent;
@@ -510,7 +479,7 @@ footer svg {
   }
 }
 
-@keyframes blink-yellow-caret {
+@keyframes blink-red-caret {
   from,
   to {
     border-color: transparent;
@@ -521,7 +490,6 @@ footer svg {
 }
 
 @keyframes cycle-type {
-  /* Word 3: "FUTURE" */
   0%,
   3% {
     width: 0;
@@ -534,8 +502,6 @@ footer svg {
   33.33% {
     width: 0;
   }
-
-  /* Word 1: "SUPPORT" */
   33.34%,
   36% {
     width: 0;
@@ -548,8 +514,6 @@ footer svg {
   66.66% {
     width: 0;
   }
-
-  /* Word 2: "MINDS" */
   66.67%,
   70% {
     width: 0;
@@ -564,7 +528,6 @@ footer svg {
   }
 }
 
-/* 2. Swap text precisely when width hits 0 */
 @keyframes change-word {
   0%,
   33.33% {
@@ -628,14 +591,5 @@ footer svg {
   to {
     opacity: 1;
     transform: translateY(0);
-  }
-}
-
-@keyframes textShimmer {
-  0% {
-    background-position: 0% center;
-  }
-  100% {
-    background-position: 200% center;
   }
 }

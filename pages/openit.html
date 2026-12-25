@@ -8,49 +8,40 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
-    <title>Open IT</title>
+    <title>OpenIT</title>
 
     <link
       rel="icon"
       type="image/svg+xml"
-      href="/favicon.svg" />
+      href="../favicon.svg" />
 
     <link
       href="../bootstrap-5.3.9-dist/css/bootstrap.min.css"
       rel="stylesheet" />
 
     <link
-      rel="preconnect"
-      href="https://fonts.googleapis.com" />
-
-    <link
-      rel="preconnect"
-      href="https://fonts.gstatic.com"
-      crossorigin />
-
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=VT323&display=swap"
+      href="../styles.css"
       rel="stylesheet" />
 
     <link
-      href="./styles/openit-styles.css"
+      href="./styles/openit.css"
       rel="stylesheet" />
   </head>
 
   <body>
     <!-- NAVIGATION BLOCK -->
-    <nav class="navbar navbar-expand py-md-2">
+    <nav class="navbar navbar-expand px-4 py-md-2">
       <div class="container justify-content-center justify-content-md-between">
         <a
           class="navbar-brand d-none d-md-inline-flex"
           href="../index.html">
-          <h1 class="fs-2 mt-2 fw-bold">NeighborhoodNerd21&trade;</h1>
+          <h1 class="fs-2 mt-2 fw-bold">NeighborhoodNerd21</h1>
         </a>
 
         <div class="navbar-nav justify-content-evenly">
           <a
             class="nav-link text-center text-small"
-            href="./pages/contact.html"
+            href="./connect.html"
             target="_self">
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -67,7 +58,7 @@
                 d="M64 416L64 192C64 139 107 96 160 96L480 96C533 96 576 139 576 192L576 416C576 469 533 512 480 512L360 512C354.8 512 349.8 513.7 345.6 516.8L230.4 603.2C226.2 606.3 221.2 608 216 608C202.7 608 192 597.3 192 584L192 512L160 512C107 512 64 469 64 416z" />
             </svg>
 
-            contact
+            connect
           </a>
 
           <a
@@ -118,122 +109,127 @@
     </nav>
 
     <main>
-      <div class="banner shadow-lg">
-        <div
-          class="hero container particles d-flex rounded-4 shadow-lg align-items-center justify-content-center">
-          <div class="row py-5">
-            <div
-              class="orb-layer"
-              aria-hidden="true">
-              <span class="orb"></span>
+      <div
+        id="openit-banner"
+        class="shadow-lg pt-5">
+        <div class="container px-5 pt-3">
+          <div
+            class="hero mx-auto container particles d-flex rounded-4 shadow-lg align-items-center justify-content-center">
+            <div class="row py-5">
+              <div
+                class="orb-layer"
+                aria-hidden="true">
+                <span class="orb"></span>
 
-              <span class="orb"></span>
+                <span class="orb"></span>
 
-              <span class="orb"></span>
+                <span class="orb"></span>
 
-              <span class="orb"></span>
+                <span class="orb"></span>
 
-              <span class="orb"></span>
+                <span class="orb"></span>
 
-              <span class="orb"></span>
+                <span class="orb"></span>
+              </div>
+              <h2 class="text-center shadow-sm">We Are Open IT</h2>
             </div>
-            <h2 class="text-center shadow-sm">We Are Open IT</h2>
-            <nav class="nav d-flex justify-content-center mt-5">
-              <a
-                class="nav-link text-center"
-                href="./pages/openit.html">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  class="icon d-block mx-auto"
-                  style="
-                    width: 2em;
-                    height: 2em;
-                    vertical-align: middle;
-                    overflow: hidden;
-                  "
-                  version="1.1"
-                  viewBox="0 0 640 640">
-                  <path
-                    d="M119.7 263.7L150.6 294.6C156.6 300.6 164.7 304 173.2 304L194.7 304C203.2 304 211.3 307.4 217.3 313.4L246.6 342.7C252.6 348.7 256 356.8 256 365.3L256 402.8C256 411.3 259.4 419.4 265.4 425.4L278.7 438.7C284.7 444.7 288.1 452.8 288.1 461.3L288.1 480C288.1 497.7 302.4 512 320.1 512C337.8 512 352.1 497.7 352.1 480L352.1 477.3C352.1 468.8 355.5 460.7 361.5 454.7L406.8 409.4C412.8 403.4 416.2 395.3 416.2 386.8L416.2 352.1C416.2 334.4 401.9 320.1 384.2 320.1L301.5 320.1C293 320.1 284.9 316.7 278.9 310.7L262.9 294.7C258.7 290.5 256.3 284.7 256.3 278.7C256.3 266.2 266.4 256.1 278.9 256.1L313.6 256.1C326.1 256.1 336.2 246 336.2 233.5C336.2 227.5 333.8 221.7 329.6 217.5L309.9 197.8C306 194 304 189.1 304 184C304 178.9 306 174 309.7 170.3L327 153C332.8 147.2 336.1 139.3 336.1 131.1C336.1 123.9 333.7 117.4 329.7 112.2C326.5 112.1 323.3 112 320.1 112C224.7 112 144.4 176.2 119.8 263.7zM528 320C528 285.4 519.6 252.8 504.6 224.2C498.2 225.1 491.9 228.1 486.7 233.3L473.3 246.7C467.3 252.7 463.9 260.8 463.9 269.3L463.9 304C463.9 321.7 478.2 336 495.9 336L520 336C522.5 336 525 335.7 527.3 335.2C527.7 330.2 527.8 325.1 527.8 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
-                </svg>
-
-                ABOUT
-              </a>
-
-              <a
-                class="nav-link text-center"
-                href="./pages/foss.html">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  class="icon d-block mx-auto"
-                  style="
-                    width: 2em;
-                    height: 2em;
-                    vertical-align: middle;
-                    overflow: hidden;
-                  "
-                  version="1.1"
-                  viewBox="0 0 640 640">
-                  <path
-                    d="M119.7 263.7L150.6 294.6C156.6 300.6 164.7 304 173.2 304L194.7 304C203.2 304 211.3 307.4 217.3 313.4L246.6 342.7C252.6 348.7 256 356.8 256 365.3L256 402.8C256 411.3 259.4 419.4 265.4 425.4L278.7 438.7C284.7 444.7 288.1 452.8 288.1 461.3L288.1 480C288.1 497.7 302.4 512 320.1 512C337.8 512 352.1 497.7 352.1 480L352.1 477.3C352.1 468.8 355.5 460.7 361.5 454.7L406.8 409.4C412.8 403.4 416.2 395.3 416.2 386.8L416.2 352.1C416.2 334.4 401.9 320.1 384.2 320.1L301.5 320.1C293 320.1 284.9 316.7 278.9 310.7L262.9 294.7C258.7 290.5 256.3 284.7 256.3 278.7C256.3 266.2 266.4 256.1 278.9 256.1L313.6 256.1C326.1 256.1 336.2 246 336.2 233.5C336.2 227.5 333.8 221.7 329.6 217.5L309.9 197.8C306 194 304 189.1 304 184C304 178.9 306 174 309.7 170.3L327 153C332.8 147.2 336.1 139.3 336.1 131.1C336.1 123.9 333.7 117.4 329.7 112.2C326.5 112.1 323.3 112 320.1 112C224.7 112 144.4 176.2 119.8 263.7zM528 320C528 285.4 519.6 252.8 504.6 224.2C498.2 225.1 491.9 228.1 486.7 233.3L473.3 246.7C467.3 252.7 463.9 260.8 463.9 269.3L463.9 304C463.9 321.7 478.2 336 495.9 336L520 336C522.5 336 525 335.7 527.3 335.2C527.7 330.2 527.8 325.1 527.8 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
-                </svg>
-
-                FOSS
-              </a>
-
-              <a
-                class="nav-link text-center"
-                href="./pages/coming-soon.html">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  class="icon d-block mx-auto"
-                  style="
-                    width: 2em;
-                    height: 2em;
-                    vertical-align: middle;
-                    overflow: hidden;
-                  "
-                  version="1.1"
-                  viewBox="0 0 640 640">
-                  <path
-                    d="M119.7 263.7L150.6 294.6C156.6 300.6 164.7 304 173.2 304L194.7 304C203.2 304 211.3 307.4 217.3 313.4L246.6 342.7C252.6 348.7 256 356.8 256 365.3L256 402.8C256 411.3 259.4 419.4 265.4 425.4L278.7 438.7C284.7 444.7 288.1 452.8 288.1 461.3L288.1 480C288.1 497.7 302.4 512 320.1 512C337.8 512 352.1 497.7 352.1 480L352.1 477.3C352.1 468.8 355.5 460.7 361.5 454.7L406.8 409.4C412.8 403.4 416.2 395.3 416.2 386.8L416.2 352.1C416.2 334.4 401.9 320.1 384.2 320.1L301.5 320.1C293 320.1 284.9 316.7 278.9 310.7L262.9 294.7C258.7 290.5 256.3 284.7 256.3 278.7C256.3 266.2 266.4 256.1 278.9 256.1L313.6 256.1C326.1 256.1 336.2 246 336.2 233.5C336.2 227.5 333.8 221.7 329.6 217.5L309.9 197.8C306 194 304 189.1 304 184C304 178.9 306 174 309.7 170.3L327 153C332.8 147.2 336.1 139.3 336.1 131.1C336.1 123.9 333.7 117.4 329.7 112.2C326.5 112.1 323.3 112 320.1 112C224.7 112 144.4 176.2 119.8 263.7zM528 320C528 285.4 519.6 252.8 504.6 224.2C498.2 225.1 491.9 228.1 486.7 233.3L473.3 246.7C467.3 252.7 463.9 260.8 463.9 269.3L463.9 304C463.9 321.7 478.2 336 495.9 336L520 336C522.5 336 525 335.7 527.3 335.2C527.7 330.2 527.8 325.1 527.8 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
-                </svg>
-
-                LINUX
-              </a>
-
-              <a
-                class="nav-link text-center"
-                href="https://github.com/neighborhoodnerd21/www/wiki"
-                target="_blank">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  class="icon d-block mx-auto"
-                  style="
-                    width: 2em;
-                    height: 2em;
-                    vertical-align: middle;
-                    overflow: hidden;
-                  "
-                  version="1.1"
-                  viewBox="0 0 640 640">
-                  <path
-                    d="M119.7 263.7L150.6 294.6C156.6 300.6 164.7 304 173.2 304L194.7 304C203.2 304 211.3 307.4 217.3 313.4L246.6 342.7C252.6 348.7 256 356.8 256 365.3L256 402.8C256 411.3 259.4 419.4 265.4 425.4L278.7 438.7C284.7 444.7 288.1 452.8 288.1 461.3L288.1 480C288.1 497.7 302.4 512 320.1 512C337.8 512 352.1 497.7 352.1 480L352.1 477.3C352.1 468.8 355.5 460.7 361.5 454.7L406.8 409.4C412.8 403.4 416.2 395.3 416.2 386.8L416.2 352.1C416.2 334.4 401.9 320.1 384.2 320.1L301.5 320.1C293 320.1 284.9 316.7 278.9 310.7L262.9 294.7C258.7 290.5 256.3 284.7 256.3 278.7C256.3 266.2 266.4 256.1 278.9 256.1L313.6 256.1C326.1 256.1 336.2 246 336.2 233.5C336.2 227.5 333.8 221.7 329.6 217.5L309.9 197.8C306 194 304 189.1 304 184C304 178.9 306 174 309.7 170.3L327 153C332.8 147.2 336.1 139.3 336.1 131.1C336.1 123.9 333.7 117.4 329.7 112.2C326.5 112.1 323.3 112 320.1 112C224.7 112 144.4 176.2 119.8 263.7zM528 320C528 285.4 519.6 252.8 504.6 224.2C498.2 225.1 491.9 228.1 486.7 233.3L473.3 246.7C467.3 252.7 463.9 260.8 463.9 269.3L463.9 304C463.9 321.7 478.2 336 495.9 336L520 336C522.5 336 525 335.7 527.3 335.2C527.7 330.2 527.8 325.1 527.8 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
-                </svg>
-
-                WIKI
-              </a>
-            </nav>
           </div>
         </div>
+
+        <nav class="nav d-flex justify-content-center gap-4 mt-5 mb-3">
+          <a
+            class="nav-link text-center"
+            href="./pages/openit.html">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="icon d-block mx-auto"
+              style="
+                width: 2em;
+                height: 2em;
+                vertical-align: middle;
+                overflow: hidden;
+              "
+              version="1.1"
+              viewBox="0 0 640 640">
+              <path
+                d="M119.7 263.7L150.6 294.6C156.6 300.6 164.7 304 173.2 304L194.7 304C203.2 304 211.3 307.4 217.3 313.4L246.6 342.7C252.6 348.7 256 356.8 256 365.3L256 402.8C256 411.3 259.4 419.4 265.4 425.4L278.7 438.7C284.7 444.7 288.1 452.8 288.1 461.3L288.1 480C288.1 497.7 302.4 512 320.1 512C337.8 512 352.1 497.7 352.1 480L352.1 477.3C352.1 468.8 355.5 460.7 361.5 454.7L406.8 409.4C412.8 403.4 416.2 395.3 416.2 386.8L416.2 352.1C416.2 334.4 401.9 320.1 384.2 320.1L301.5 320.1C293 320.1 284.9 316.7 278.9 310.7L262.9 294.7C258.7 290.5 256.3 284.7 256.3 278.7C256.3 266.2 266.4 256.1 278.9 256.1L313.6 256.1C326.1 256.1 336.2 246 336.2 233.5C336.2 227.5 333.8 221.7 329.6 217.5L309.9 197.8C306 194 304 189.1 304 184C304 178.9 306 174 309.7 170.3L327 153C332.8 147.2 336.1 139.3 336.1 131.1C336.1 123.9 333.7 117.4 329.7 112.2C326.5 112.1 323.3 112 320.1 112C224.7 112 144.4 176.2 119.8 263.7zM528 320C528 285.4 519.6 252.8 504.6 224.2C498.2 225.1 491.9 228.1 486.7 233.3L473.3 246.7C467.3 252.7 463.9 260.8 463.9 269.3L463.9 304C463.9 321.7 478.2 336 495.9 336L520 336C522.5 336 525 335.7 527.3 335.2C527.7 330.2 527.8 325.1 527.8 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
+            </svg>
+
+            ABOUT
+          </a>
+
+          <a
+            class="nav-link text-center"
+            href="./pages/foss.html">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="icon d-block mx-auto"
+              style="
+                width: 2em;
+                height: 2em;
+                vertical-align: middle;
+                overflow: hidden;
+              "
+              version="1.1"
+              viewBox="0 0 640 640">
+              <path
+                d="M119.7 263.7L150.6 294.6C156.6 300.6 164.7 304 173.2 304L194.7 304C203.2 304 211.3 307.4 217.3 313.4L246.6 342.7C252.6 348.7 256 356.8 256 365.3L256 402.8C256 411.3 259.4 419.4 265.4 425.4L278.7 438.7C284.7 444.7 288.1 452.8 288.1 461.3L288.1 480C288.1 497.7 302.4 512 320.1 512C337.8 512 352.1 497.7 352.1 480L352.1 477.3C352.1 468.8 355.5 460.7 361.5 454.7L406.8 409.4C412.8 403.4 416.2 395.3 416.2 386.8L416.2 352.1C416.2 334.4 401.9 320.1 384.2 320.1L301.5 320.1C293 320.1 284.9 316.7 278.9 310.7L262.9 294.7C258.7 290.5 256.3 284.7 256.3 278.7C256.3 266.2 266.4 256.1 278.9 256.1L313.6 256.1C326.1 256.1 336.2 246 336.2 233.5C336.2 227.5 333.8 221.7 329.6 217.5L309.9 197.8C306 194 304 189.1 304 184C304 178.9 306 174 309.7 170.3L327 153C332.8 147.2 336.1 139.3 336.1 131.1C336.1 123.9 333.7 117.4 329.7 112.2C326.5 112.1 323.3 112 320.1 112C224.7 112 144.4 176.2 119.8 263.7zM528 320C528 285.4 519.6 252.8 504.6 224.2C498.2 225.1 491.9 228.1 486.7 233.3L473.3 246.7C467.3 252.7 463.9 260.8 463.9 269.3L463.9 304C463.9 321.7 478.2 336 495.9 336L520 336C522.5 336 525 335.7 527.3 335.2C527.7 330.2 527.8 325.1 527.8 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
+            </svg>
+
+            FOSS
+          </a>
+
+          <a
+            class="nav-link text-center"
+            href="./pages/coming-soon.html">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="icon d-block mx-auto"
+              style="
+                width: 2em;
+                height: 2em;
+                vertical-align: middle;
+                overflow: hidden;
+              "
+              version="1.1"
+              viewBox="0 0 640 640">
+              <path
+                d="M119.7 263.7L150.6 294.6C156.6 300.6 164.7 304 173.2 304L194.7 304C203.2 304 211.3 307.4 217.3 313.4L246.6 342.7C252.6 348.7 256 356.8 256 365.3L256 402.8C256 411.3 259.4 419.4 265.4 425.4L278.7 438.7C284.7 444.7 288.1 452.8 288.1 461.3L288.1 480C288.1 497.7 302.4 512 320.1 512C337.8 512 352.1 497.7 352.1 480L352.1 477.3C352.1 468.8 355.5 460.7 361.5 454.7L406.8 409.4C412.8 403.4 416.2 395.3 416.2 386.8L416.2 352.1C416.2 334.4 401.9 320.1 384.2 320.1L301.5 320.1C293 320.1 284.9 316.7 278.9 310.7L262.9 294.7C258.7 290.5 256.3 284.7 256.3 278.7C256.3 266.2 266.4 256.1 278.9 256.1L313.6 256.1C326.1 256.1 336.2 246 336.2 233.5C336.2 227.5 333.8 221.7 329.6 217.5L309.9 197.8C306 194 304 189.1 304 184C304 178.9 306 174 309.7 170.3L327 153C332.8 147.2 336.1 139.3 336.1 131.1C336.1 123.9 333.7 117.4 329.7 112.2C326.5 112.1 323.3 112 320.1 112C224.7 112 144.4 176.2 119.8 263.7zM528 320C528 285.4 519.6 252.8 504.6 224.2C498.2 225.1 491.9 228.1 486.7 233.3L473.3 246.7C467.3 252.7 463.9 260.8 463.9 269.3L463.9 304C463.9 321.7 478.2 336 495.9 336L520 336C522.5 336 525 335.7 527.3 335.2C527.7 330.2 527.8 325.1 527.8 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
+            </svg>
+
+            LINUX
+          </a>
+
+          <a
+            class="nav-link text-center"
+            href="https://github.com/neighborhoodnerd21/www/wiki"
+            target="_blank">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="icon d-block mx-auto"
+              style="
+                width: 2em;
+                height: 2em;
+                vertical-align: middle;
+                overflow: hidden;
+              "
+              version="1.1"
+              viewBox="0 0 640 640">
+              <path
+                d="M119.7 263.7L150.6 294.6C156.6 300.6 164.7 304 173.2 304L194.7 304C203.2 304 211.3 307.4 217.3 313.4L246.6 342.7C252.6 348.7 256 356.8 256 365.3L256 402.8C256 411.3 259.4 419.4 265.4 425.4L278.7 438.7C284.7 444.7 288.1 452.8 288.1 461.3L288.1 480C288.1 497.7 302.4 512 320.1 512C337.8 512 352.1 497.7 352.1 480L352.1 477.3C352.1 468.8 355.5 460.7 361.5 454.7L406.8 409.4C412.8 403.4 416.2 395.3 416.2 386.8L416.2 352.1C416.2 334.4 401.9 320.1 384.2 320.1L301.5 320.1C293 320.1 284.9 316.7 278.9 310.7L262.9 294.7C258.7 290.5 256.3 284.7 256.3 278.7C256.3 266.2 266.4 256.1 278.9 256.1L313.6 256.1C326.1 256.1 336.2 246 336.2 233.5C336.2 227.5 333.8 221.7 329.6 217.5L309.9 197.8C306 194 304 189.1 304 184C304 178.9 306 174 309.7 170.3L327 153C332.8 147.2 336.1 139.3 336.1 131.1C336.1 123.9 333.7 117.4 329.7 112.2C326.5 112.1 323.3 112 320.1 112C224.7 112 144.4 176.2 119.8 263.7zM528 320C528 285.4 519.6 252.8 504.6 224.2C498.2 225.1 491.9 228.1 486.7 233.3L473.3 246.7C467.3 252.7 463.9 260.8 463.9 269.3L463.9 304C463.9 321.7 478.2 336 495.9 336L520 336C522.5 336 525 335.7 527.3 335.2C527.7 330.2 527.8 325.1 527.8 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
+            </svg>
+
+            WIKI
+          </a>
+        </nav>
       </div>
 
-      <div class="">
+      <div class="px-5 py-3">
         <div class="container">
-          <div class="row">
-            <h2 class="mb-4">Why does IT Matter?</h2>
+          <div class="row px-3">
+            <h2 class="mb-4">Why Does IT Matter?</h2>
 
-            <p class="">
+            <p class="fs-5">
               Non-profits run on missions, not machines. Yet every mission now
               depends on technology. Donor records, grant applications, email,
               payments, volunteer schedules, and the personal information of the
@@ -242,15 +238,15 @@
               win back.
             </p>
 
-            <p class="">
+            <p class="fs-5">
               Small organizations are especially exposed. Tight budgets,
               stretched staff, and rotating volunteers mean IT is often handled
               informally, if at all.
             </p>
           </div>
 
-          <div class="row">
-            <p class="fw-bolder">Unmanaged IT commonly leads to:</p>
+          <div class="row px-3">
+            <p class="fs-5 fw-bolder">Unmanaged IT commonly leads to:</p>
 
             <ul class="list-unstyled">
               <li class="d-flex align-items-start mb-2">
@@ -356,56 +352,119 @@
             </ul>
           </div>
 
-          <div class="row">
-            <p class="">
+          <div class="row px-3">
+            <p class="fs-5">
               The good news is that managing technology well doesn't require a
               large budget. You need clear ownership, a basic plan, and someone
               to turn to when questions come up.
             </p>
 
+            <div class="container justify-content-between">
+              <div class="row row-cols-1 row-cols-lg-3 align-items-stretch">
+                <div class="col p-3">
+                  <div
+                    class="card card-bounce particles shadow-lg rounded-4 py-4">
+                    <div
+                      class="orb-layer"
+                      aria-hidden="true">
+                      <span class="orb"></span>
+                      <span class="orb"></span>
+                      <span class="orb"></span>
+                      <span class="orb"></span>
+                      <span class="orb"></span>
+                      <span class="orb"></span>
+                    </div>
+                    <div class="d-flex align-items-center my-auto">
+                      <div class="card-text text-center particles-text">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="vertical-align: middle; overflow: hidden"
+                          version="1.1"
+                          viewBox="0 0 640 640">
+                          <path
+                            d="M320 64C324.6 64 329.2 65 333.4 66.9L521.8 146.8C543.8 156.1 560.2 177.8 560.1 204C559.6 303.2 518.8 484.7 346.5 567.2C329.8 575.2 310.4 575.2 293.7 567.2C121.3 484.7 80.6 303.2 80.1 204C80 177.8 96.4 156.1 118.4 146.8L306.7 66.9C310.9 65 315.4 64 320 64zM320 130.8L320 508.9C458 442.1 495.1 294.1 496 205.5L320 130.9L320 130.9z" />
+                        </svg>
+
+                        <p class="mb-1 fs-4">Security</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col p-3">
+                  <div
+                    class="card card-bounce particles shadow-lg rounded-4 py-4">
+                    <div
+                      class="orb-layer"
+                      aria-hidden="true">
+                      <span class="orb"></span>
+                      <span class="orb"></span>
+                      <span class="orb"></span>
+                      <span class="orb"></span>
+                      <span class="orb"></span>
+                      <span class="orb"></span>
+                    </div>
+                    <div class="d-flex align-items-center my-auto">
+                      <div class="card-text text-center particles-text">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="vertical-align: middle; overflow: hidden"
+                          version="1.1"
+                          viewBox="0 0 640 640">
+                          <path
+                            d="M320 64C324.6 64 329.2 65 333.4 66.9L521.8 146.8C543.8 156.1 560.2 177.8 560.1 204C559.6 303.2 518.8 484.7 346.5 567.2C329.8 575.2 310.4 575.2 293.7 567.2C121.3 484.7 80.6 303.2 80.1 204C80 177.8 96.4 156.1 118.4 146.8L306.7 66.9C310.9 65 315.4 64 320 64zM320 130.8L320 508.9C458 442.1 495.1 294.1 496 205.5L320 130.9L320 130.9z" />
+                        </svg>
+
+                        <p class="mb-1 fs-4">Continuity</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col p-3">
+                  <div
+                    class="card card-bounce particles shadow-lg rounded-4 py-4">
+                    <div
+                      class="orb-layer"
+                      aria-hidden="true">
+                      <span class="orb"></span>
+
+                      <span class="orb"></span>
+
+                      <span class="orb"></span>
+
+                      <span class="orb"></span>
+
+                      <span class="orb"></span>
+
+                      <span class="orb"></span>
+                    </div>
+                    <div class="d-flex align-items-center my-auto">
+                      <div class="card-text text-center particles-text">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="vertical-align: middle; overflow: hidden"
+                          version="1.1"
+                          viewBox="0 0 640 640">
+                          <path
+                            d="M320 64C324.6 64 329.2 65 333.4 66.9L521.8 146.8C543.8 156.1 560.2 177.8 560.1 204C559.6 303.2 518.8 484.7 346.5 567.2C329.8 575.2 310.4 575.2 293.7 567.2C121.3 484.7 80.6 303.2 80.1 204C80 177.8 96.4 156.1 118.4 146.8L306.7 66.9C310.9 65 315.4 64 320 64zM320 130.8L320 508.9C458 442.1 495.1 294.1 496 205.5L320 130.9L320 130.9z" />
+                        </svg>
+
+                        <p class="mb-1 fs-4">Availability</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             <div class="container grabby-grid px-5 py-4 text-center">
               <div class="row row-cols-3 px-4">
-                <div class="col">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    class="feature-icon-small"
-                    style="vertical-align: middle; overflow: hidden"
-                    version="1.1"
-                    viewBox="0 0 640 640">
-                    <path
-                      d="M320 64C324.6 64 329.2 65 333.4 66.9L521.8 146.8C543.8 156.1 560.2 177.8 560.1 204C559.6 303.2 518.8 484.7 346.5 567.2C329.8 575.2 310.4 575.2 293.7 567.2C121.3 484.7 80.6 303.2 80.1 204C80 177.8 96.4 156.1 118.4 146.8L306.7 66.9C310.9 65 315.4 64 320 64zM320 130.8L320 508.9C458 442.1 495.1 294.1 496 205.5L320 130.9L320 130.9z" />
-                  </svg>
+                <div class="col"></div>
 
-                  <p class="mb-1 fs-4">Security</p>
-                </div>
+                <div class="col"></div>
 
-                <div class="col">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    class="feature-icon-small"
-                    style="vertical-align: middle; overflow: hidden"
-                    version="1.1"
-                    viewBox="0 0 640 640">
-                    <path
-                      d="M320 64C324.6 64 329.2 65 333.4 66.9L521.8 146.8C543.8 156.1 560.2 177.8 560.1 204C559.6 303.2 518.8 484.7 346.5 567.2C329.8 575.2 310.4 575.2 293.7 567.2C121.3 484.7 80.6 303.2 80.1 204C80 177.8 96.4 156.1 118.4 146.8L306.7 66.9C310.9 65 315.4 64 320 64zM320 130.8L320 508.9C458 442.1 495.1 294.1 496 205.5L320 130.9L320 130.9z" />
-                  </svg>
-
-                  <p class="mb-1 fs-4">Continuity</p>
-                </div>
-
-                <div class="col">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    class="feature-icon-small"
-                    style="vertical-align: middle; overflow: hidden"
-                    version="1.1"
-                    viewBox="0 0 640 640">
-                    <path
-                      d="M320 64C324.6 64 329.2 65 333.4 66.9L521.8 146.8C543.8 156.1 560.2 177.8 560.1 204C559.6 303.2 518.8 484.7 346.5 567.2C329.8 575.2 310.4 575.2 293.7 567.2C121.3 484.7 80.6 303.2 80.1 204C80 177.8 96.4 156.1 118.4 146.8L306.7 66.9C310.9 65 315.4 64 320 64zM320 130.8L320 508.9C458 442.1 495.1 294.1 496 205.5L320 130.9L320 130.9z" />
-                  </svg>
-
-                  <p class="mb-1 fs-4">Availability</p>
-                </div>
+                <div class="col"></div>
               </div>
             </div>
           </div>
@@ -413,19 +472,17 @@
           <div class="row mt-3">
             <h2 class="mb-4">How will Open IT Help?</h2>
 
-            <p class="fs-5 fs-md-4 fw-light py-3">
+            <p class="fs-5">
               The strength of the Open IT vision finds roots in three core
               values:
             </p>
-            <div
-              id="card-block"
-              class="py-4">
-              <!-- CARD BLOCK -->
-              <div class="container justify-content-between px-2">
+
+            <div class="py-4">
+              <div class="container justify-content-between">
                 <div class="row row-cols-1 row-cols-lg-3 align-items-stretch">
                   <div class="col p-3">
                     <div
-                      class="card card-bounce particles shadow-lg rounded-4 px-3 py-4">
+                      class="card card-bounce particles shadow-lg rounded-4 py-4">
                       <div
                         class="orb-layer"
                         aria-hidden="true">
@@ -454,7 +511,7 @@
 
                   <div class="col p-3">
                     <div
-                      class="card card-bounce particles shadow-lg rounded-4 px-3 py-4">
+                      class="card card-bounce particles shadow-lg rounded-4 py-4">
                       <div
                         class="orb-layer"
                         aria-hidden="true">
@@ -483,7 +540,7 @@
 
                   <div class="col p-3">
                     <div
-                      class="card card-bounce particles shadow-lg rounded-4 px-3 py-4">
+                      class="card card-bounce particles shadow-lg rounded-4 py-4">
                       <div
                         class="orb-layer"
                         aria-hidden="true">
@@ -519,7 +576,7 @@
               </div>
             </div>
 
-            <p class="">
+            <p class="fs-5">
               We are tailoring our services to the needs of small businesses and
               nonprofits. Our goal is to give teams with limited technical
               experience clear, reliable guidance, so they can solve problems
@@ -527,7 +584,7 @@
               searching for answers online.
             </p>
 
-            <p class="">
+            <p class="fs-5">
               To keep our support accessible at little to no cost, we work with
               organizations primarily by email and scheduled virtual meetings.
               To protect the integrity of your systems, networks, and accounts,
@@ -536,7 +593,7 @@
               guidance rather than taking control of your environment.
             </p>
 
-            <p class="">
+            <p class="fs-5">
               Our approach is rooted in open-source thinking: solutions improve
               when they are shared, examined, and refined by many people.
               Instead of each small organization solving the same problems
@@ -546,29 +603,29 @@
               organization.
             </p>
 
-            <p class="">
+            <p class="fs-5">
               If you are a non-profit or small business looking for support,
               please reach out to us. Answers are completely free, no fees or
               dues required.
             </p>
 
-            <p class="">
+            <p class="fs-5">
               What we offer are shared solutions. We are not IT consultants; we
               are Open IT Collaborators.
             </p>
           </div>
         </div>
-      </div>
 
-      <!-- MORE INFO -->
-      <div class="container mt-4 mb-5 py-5">
-        <div class="text-center">
-          <div class="d-inline-flex gap-3">
-            <a
-              href="mailto:nn21@neighborhoodnerd21.com"
-              class="d-inline-flex align-items-center btn btn-primary btn-lg rounded-pill">
-              Get Help Now!
-            </a>
+        <!-- MORE INFO -->
+        <div class="container mt-4 mb-5 py-5">
+          <div class="text-center">
+            <div class="d-inline-flex gap-3">
+              <a
+                href="mailto:nn21@neighborhoodnerd21.com"
+                class="d-inline-flex align-items-center btn btn-primary btn-lg rounded-pill">
+                Get Help Now!
+              </a>
+            </div>
           </div>
         </div>
       </div>
