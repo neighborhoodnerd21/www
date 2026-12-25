@@ -3,7 +3,7 @@
   font-family: "Google Sans";
   src: url("./public/fonts/google-sans/googlesans-regular.woff2")
     format("woff2");
-  font-weight: 400;
+  font-weight: 200;
   font-style: normal;
   font-display: swap;
 }
@@ -11,7 +11,7 @@
 @font-face {
   font-family: "Google Sans";
   src: url("./public/fonts/google-sans/googlesans-bold.woff2") format("woff2");
-  font-weight: 800;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -19,8 +19,16 @@
 @font-face {
   font-family: "Google Sans";
   src: url("./public/fonts/google-sans/googlesans-italic.woff2") format("woff2");
-  font-weight: 400;
+  font-weight: 200;
   font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "BungeeInline Regular";
+  src: url("./public/fonts/bungeeinline-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
   font-display: swap;
 }
 
@@ -43,9 +51,9 @@ html {
   margin: 0;
   padding: 0;
   font-family: "Google Sans", sans-serif;
-  font-weight: 300;
+  font-weight: 200;
   font-style: normal;
-  font-size: 18px;
+  font-size: 16px;
 }
 
 body {
@@ -57,12 +65,13 @@ body {
 }
 
 h1 {
-  font-weight: 700;
+  font-weight: 600;
   font-size: 2rem;
 }
 
 h2 {
-  font-weight: 700;
+  font-family: "Google Sans", sans-serif;
+  font-weight: 600;
   font-size: 1.5rem;
 }
 
@@ -127,9 +136,14 @@ p {
 footer {
   margin: 1.5rem;
   min-height: 10dvh;
-  font-size: 0.7rem;
+  font-size: 0.9rem;
   color: var(--cyberpunk-sky-30);
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+footer .row {
+  border-color: var(--cyberpunk-sky-30);
+  border-top: 1px solid;
 }
 /* <--- end ---> */
 
@@ -324,11 +338,15 @@ footer {
 
 @media screen and (min-width: 768px) {
   h1 {
-    font-size: 2rem;
+    font-size: 3rem;
   }
 
   h2 {
-    font-size: 1.5rem;
+    font-size: 2rem;
+  }
+
+  h3 {
+    font-size: 1.7rem;
   }
 
   #nn21-hero {
