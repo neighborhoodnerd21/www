@@ -1,26 +1,80 @@
-/* --- GLOBALS --- */
 @font-face {
-  font-family: "Google Sans";
-  src: url("./public/fonts/google-sans/googlesans-regular.woff2")
-    format("woff2");
-  font-weight: 200;
+  font-family: "This Digital";
+  src: url("./public/fonts/sixtyfour.woff2") format("woff2");
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Google Sans";
-  src: url("./public/fonts/google-sans/googlesans-bold.woff2") format("woff2");
-  font-weight: 600;
+  font-family: "This Digital";
+  src: url("./public/fonts/sixtyfour.woff2") format("woff2");
+  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Google Sans";
-  src: url("./public/fonts/google-sans/googlesans-italic.woff2") format("woff2");
-  font-weight: 200;
+  font-family: "This Sans";
+  src: url("./public/fonts/lato-thin.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "This Sans";
+  src: url("./public/fonts/lato-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "This Sans";
+  src: url("./public/fonts/lato-black.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "This Sans";
+  src: url("./public/fonts/lato-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "This Sans";
+  src: url("./public/fonts/lato-italic.woff2") format("woff2");
+  font-weight: 400;
   font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "This Mono Two";
+  src: url("./public/fonts/synemono.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "This Mono";
+  src: url("./public/fonts/spacemono.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "This Mono";
+  src: url("./public/fonts/spacemono-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
   font-display: swap;
 }
 
@@ -42,8 +96,8 @@
 html {
   margin: 0;
   padding: 0;
-  font-family: "Google Sans", sans-serif;
-  font-weight: 200;
+  font-family: "This Sans", sans-serif;
+  font-weight: 400;
   font-style: normal;
   font-size: 16px;
 }
@@ -58,13 +112,14 @@ body {
 }
 
 h1 {
-  font-weight: 600;
+  font-family: "This Sans", sans-serif;
+  font-weight: 700;
   font-size: 2rem;
 }
 
 h2 {
-  font-family: "Google Sans", sans-serif;
-  font-weight: 600;
+  font-family: "This Sans", sans-serif;
+  font-weight: 700;
   font-size: 1.5rem;
 }
 
@@ -352,7 +407,8 @@ footer .row {
 
   .type-welcome {
     overflow: hidden;
-    font-family: monospace;
+    font-family: "This Mono Two", monospace;
+    font-size: 3rem;
     color: var(--cyberpunk-yellow);
     border-right: 0.15em solid cyan;
     white-space: nowrap;
@@ -369,7 +425,8 @@ footer .row {
   .type-cycle {
     display: inline-block;
     overflow: hidden;
-    font-family: monospace;
+    font-family: "This Mono Two", monospace;
+    font-size: 2rem;
     color: var(--cyberpunk-blue);
     border-right: 0.7em solid cyan;
     white-space: nowrap;
