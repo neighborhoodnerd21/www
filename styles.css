@@ -120,7 +120,7 @@ h1 {
 h2 {
   font-family: "This Sans", sans-serif;
   font-weight: 700;
-  font-size: 1.5rem;
+  font-size: 1rem;
 }
 
 p {
@@ -159,8 +159,8 @@ p {
 }
 
 .nav-link svg {
-  width: 3.5em;
-  height: 3.5em;
+  width: 2em;
+  height: 2em;
   fill: currentColor;
 }
 
@@ -179,8 +179,16 @@ p {
 .icon-sm {
   width: 2rem;
   height: 2rem;
-  fill: #ffd500;
+  fill: var(--cyberpunk-sky-30);
   margin: 3px;
+}
+
+.type-welcome {
+  overflow: hidden;
+  font-family: "This Mono Two", monospace;
+  font-size: 2.5rem;
+  color: var(--cyberpunk-yellow);
+  margin: 0 auto;
 }
 
 footer {
@@ -318,17 +326,17 @@ footer .row {
 }
 
 .terminal-window {
-  width: 100%;
-  max-width: 1000px;
-  height: 400px;
-  margin: 2rem auto;
+  width: 95%;
+  max-width: 100%;
+  height: fit-content;
+  margin: auto;
   background-color: black;
   border-radius: 10px;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  font-family: "Fira Code", "Courier New", Courier, monospace;
+  font-family: "This Mono", Courier, monospace;
 }
 
 .terminal-header {
@@ -403,6 +411,20 @@ footer .row {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+  }
+
+  .terminal-window {
+    width: 100%;
+    max-width: 1000px;
+    height: 400px;
+    margin: 2rem auto;
+    background-color: black;
+    border-radius: 10px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    font-family: "Fira Code", "Courier New", Courier, monospace;
   }
 
   .type-welcome {
