@@ -30,7 +30,7 @@
   --cyberpunk-dark: rgba(0, 6, 14, 1);
   --cyberpunk-lime: rgba(154, 159, 23, 1);
   --cyberpunk-sky: rgba(84, 193, 230, 1);
-  --cyberpunk-sky-30: rgba(84, 193, 230, 0.3);
+  --cyberpunk-sky-30: rgba(84, 193, 230, 0.2);
   --cyberpunk-sky-80: rgba(84, 193, 230, 0.8);
   --cyberpunk-red: rgba(197, 0, 60, 1);
   --cyberpunk-darkred: rgba(136, 4, 37, 1);
@@ -104,6 +104,8 @@ p {
 }
 
 .nav-link svg {
+  width: 3.5em;
+  height: 3.5em;
   fill: currentColor;
 }
 
@@ -252,16 +254,12 @@ footer .row {
   --delay: 3.5s;
   --drift: -15px;
 }
-/* --- end --- */
 
-/* --- LOCAL --- */
-#nn21-hero {
+.hero {
   background-image: url("./public/img/banner-1.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  min-height: 80vh;
-  min-height: 80dvh;
 }
 
 .terminal-window {

@@ -3,16 +3,6 @@ h3 {
   color: var(--cyberpunk-sky-80);
 }
 
-#openit-hero {
-  background-image: url("../../public/img/banner-1.webp");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  padding: 15px;
-  min-height: 60vh;
-  align-content: center;
-}
-
 .openit-hero-banner {
   background: var(--cyberpunk-dark);
   min-height: 35vh;
