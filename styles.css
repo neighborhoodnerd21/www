@@ -191,6 +191,11 @@ p {
   margin: 0 auto;
 }
 
+.card-bounce:hover {
+  transform: translateY(-5px);
+  border: 1px solid var(--cobalt-trans-80);
+}
+
 footer {
   margin: 1.5rem;
   height: 20vh;
